@@ -1,0 +1,19 @@
+===== DENEY A: Regresyon (RF), test =====
+                 Özellik seti  R2_log   MAE_TL
+        Temiz (kullandığımız)   0.663 1707.471
+    + estimated_revenue_l365d   0.678 1622.466
++ price_quote_price_per_night   1.000    3.932
+
+===== DENEY B: Sınıflandırma (RF balanced), test macro-F1 =====
+                        Özellik seti  Test_macroF1
+               Temiz (kullandığımız)        0.8422
+                     + property_type        0.9330
++ oda tipine göre ev sahibi sayıları        0.9366
+
+Rastgele bölmede, test ilanlarının %76.1'inin ev sahibi eğitimde de var
+En çok ilanı olan ev sahibinin ilan sayısı: 334
+
+===== DENEY C: Bölme yöntemi (temiz özellikler) =====
+                               Bölme  n_test_reg  Reg_R2_log  Reg_MAE_TL  Sinif_macroF1
+                            Rastgele        4886       0.663    1707.471          0.842
+Ev sahibine göre (GroupShuffleSplit)        4856       0.529    2181.804          0.543

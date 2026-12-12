@@ -1,0 +1,39 @@
+k= 2  inertia=    225309  silhouette=0.182
+k= 3  inertia=    201227  silhouette=0.177
+k= 4  inertia=    179997  silhouette=0.191
+k= 5  inertia=    168078  silhouette=0.189
+k= 6  inertia=    157793  silhouette=0.199
+k= 7  inertia=    151740  silhouette=0.162
+k= 8  inertia=    144062  silhouette=0.172
+k= 9  inertia=    136530  silhouette=0.173
+k=10  inertia=    131288  silhouette=0.175
+
+Kullanılan k: 6
+
+Küme profilleri:
+       adet  kisi  yatak_odasi  olanak  min_gece_medyan  musait_gun  yorum_medyan  ev_sahibi_ilan_medyan  superhost_orani  medyan_fiyat_TL
+kume
+0     7915  2.88         1.29   19.77            100.0      329.06           0.0                    1.0             0.01          1968.09
+1     5380  3.67         1.41   40.81              2.0      268.82          26.0                    9.0             1.00          5286.00
+2     1988  8.63         3.80   36.15              3.0      304.78           3.0                    7.0             0.16          8471.00
+3     3230  3.09         1.28   31.03              3.0       80.01           6.0                    4.0             0.04          3322.00
+4     8303  2.99         1.12   28.56              1.0      336.67           4.0                   10.0             0.00          3678.50
+5      416  3.72         1.63   26.52              1.0      253.16           2.0                    4.0             0.17          5000.00
+
+Küme x oda tipi (satır = %100):
+ room_type  Entire home/apt  Hotel room  Private room  Shared room
+kume
+0                     0.57        0.00          0.43         0.00
+1                     0.85        0.00          0.14         0.00
+2                     0.92        0.00          0.07         0.00
+3                     0.66        0.00          0.33         0.00
+4                     0.61        0.03          0.35         0.01
+5                     0.63        0.00          0.37         0.00
+
+Her kümede en sık 3 ilçe:
+  küme 0: {'Sisli': 0.15, 'Beyoglu': 0.15, 'Fatih': 0.1}
+  küme 1: {'Beyoglu': 0.43, 'Fatih': 0.17, 'Sisli': 0.13}
+  küme 2: {'Beyoglu': 0.26, 'Sisli': 0.19, 'Fatih': 0.13}
+  küme 3: {'Beyoglu': 0.25, 'Fatih': 0.13, 'Sisli': 0.13}
+  küme 4: {'Beyoglu': 0.31, 'Fatih': 0.21, 'Sisli': 0.12}
+  küme 5: {'Sile': 0.98, 'Beykoz': 0.02}

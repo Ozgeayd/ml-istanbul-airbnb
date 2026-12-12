@@ -1,0 +1,9 @@
+# Sanal ortam ve IDE ayarları
+.venv/
+.idea/
+
+# Python'un geçici dosyaları
+__pycache__/
+
+# Veri (büyük dosya, kaynağı README'de belirtiliyor)
+data/

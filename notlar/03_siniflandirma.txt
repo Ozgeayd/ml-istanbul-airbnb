@@ -1,0 +1,83 @@
+Eğitim sınıf dağılımı:
+ room_type
+Entire home/apt    14689
+Private room        6752
+Hotel room           218
+Shared room          126
+Name: count, dtype: int64
+Test sınıf dağılımı:
+ room_type
+Entire home/apt    3673
+Private room       1688
+Hotel room           54
+Shared room          32
+Name: count, dtype: int64
+
+ANN denemesi (macro-F1):
+ katmanlar  alpha  CV_egitim_F1  CV_dogrulama_F1
+    (16,) 0.0001        0.6088           0.5927
+    (64,) 0.0001        0.7555           0.7100
+(128, 64) 0.0001        0.8316           0.7468
+    (16,) 0.0100        0.6420           0.6063
+    (64,) 0.0100        0.7278           0.6874
+(128, 64) 0.0100        0.8131           0.7377
+Seçilen ANN: {'model__alpha': 0.0001, 'model__hidden_layer_sizes': (128, 64)}
+
+===== Baseline — TEST =====
+                 precision    recall  f1-score   support
+
+Entire home/apt      0.674     1.000     0.805      3673
+   Private room      0.000     0.000     0.000      1688
+     Hotel room      0.000     0.000     0.000        54
+    Shared room      0.000     0.000     0.000        32
+
+       accuracy                          0.674      5447
+      macro avg      0.169     0.250     0.201      5447
+   weighted avg      0.455     0.674     0.543      5447
+
+
+===== RF — TEST =====
+                 precision    recall  f1-score   support
+
+Entire home/apt      0.919     0.949     0.934      3673
+   Private room      0.865     0.824     0.844      1688
+     Hotel room      1.000     0.685     0.813        54
+    Shared room      0.900     0.281     0.429        32
+
+       accuracy                          0.904      5447
+      macro avg      0.921     0.685     0.755      5447
+   weighted avg      0.903     0.904     0.902      5447
+
+
+===== RF_balanced — TEST =====
+                 precision    recall  f1-score   support
+
+Entire home/apt      0.950     0.912     0.930      3673
+   Private room      0.814     0.897     0.854      1688
+     Hotel room      0.976     0.759     0.854        54
+    Shared room      0.950     0.594     0.731        32
+
+       accuracy                          0.904      5447
+      macro avg      0.923     0.790     0.842      5447
+   weighted avg      0.908     0.904     0.905      5447
+
+
+===== ANN — TEST =====
+                 precision    recall  f1-score   support
+
+Entire home/apt      0.894     0.900     0.897      3673
+   Private room      0.766     0.770     0.768      1688
+     Hotel room      0.970     0.593     0.736        54
+    Shared room      0.550     0.344     0.423        32
+
+       accuracy                          0.853      5447
+      macro avg      0.795     0.652     0.706      5447
+   weighted avg      0.853     0.853     0.853      5447
+
+
+===== SONUÇ TABLOSU (macro-F1) =====
+      Model  CV_F1  Egitim_F1  Test_F1
+   Baseline 0.2014     0.2014   0.2014
+         RF 0.7639     1.0000   0.7549
+RF_balanced 0.8107     0.9917   0.8422
+        ANN 0.7468     0.7803   0.7060

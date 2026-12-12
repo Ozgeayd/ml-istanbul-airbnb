@@ -1,0 +1,180 @@
+Boyut: (27232, 90)
+
+Tüm sütunlar:
+ ['id', 'listing_url', 'scrape_id', 'last_scraped', 'source', 'name', 'description', 'neighborhood_overview', 'picture_url', 'host_id', 'host_url', 'host_profile_id', 'host_profile_url', 'host_name', 'host_since', 'hosts_time_as_user_years', 'hosts_time_as_user_months', 'hosts_time_as_host_years', 'hosts_time_as_host_months', 'host_location', 'host_about', 'host_response_time', 'host_response_rate', 'host_acceptance_rate', 'host_is_superhost', 'host_thumbnail_url', 'host_picture_url', 'host_neighbourhood', 'host_listings_count', 'host_total_listings_count', 'host_verifications', 'host_has_profile_pic', 'host_identity_verified', 'neighbourhood', 'neighbourhood_cleansed', 'neighbourhood_group_cleansed', 'latitude', 'longitude', 'property_type', 'room_type', 'accommodates', 'bathrooms', 'bathrooms_text', 'bedrooms', 'beds', 'amenities', 'price', 'price_quote_checkin_date', 'price_quote_checkout_date', 'price_quote_total_price', 'price_quote_price_per_night', 'price_quote_raw', 'minimum_nights', 'maximum_nights', 'minimum_minimum_nights', 'maximum_minimum_nights', 'minimum_maximum_nights', 'maximum_maximum_nights', 'minimum_nights_avg_ntm', 'maximum_nights_avg_ntm', 'calendar_updated', 'has_availability', 'availability_30', 'availability_60', 'availability_90', 'availability_365', 'calendar_last_scraped', 'number_of_reviews', 'number_of_reviews_ltm', 'number_of_reviews_l30d', 'availability_eoy', 'number_of_reviews_ly', 'estimated_occupancy_l365d', 'estimated_revenue_l365d', 'first_review', 'last_review', 'review_scores_rating', 'review_scores_accuracy', 'review_scores_cleanliness', 'review_scores_checkin', 'review_scores_communication', 'review_scores_location', 'review_scores_value', 'license', 'instant_bookable', 'calculated_host_listings_count', 'calculated_host_listings_count_entire_homes', 'calculated_host_listings_count_private_rooms', 'calculated_host_listings_count_shared_rooms', 'reviews_per_month']
+
+Eksik değeri olan sütunlar:
+                               eksik  yuzde
+host_since                    27232  100.0
+neighborhood_overview         27232  100.0
+host_response_time            27232  100.0
+host_response_rate            27232  100.0
+host_total_listings_count     27232  100.0
+host_neighbourhood            27232  100.0
+host_thumbnail_url            27232  100.0
+host_acceptance_rate          27232  100.0
+instant_bookable              27232  100.0
+calendar_updated              27232  100.0
+neighbourhood_group_cleansed  27232  100.0
+bathrooms                     27232  100.0
+host_verifications            27232  100.0
+neighbourhood                 27232  100.0
+source                        16563   60.8
+host_about                    15958   58.6
+host_location                  9770   35.9
+review_scores_location         9662   35.5
+first_review                   9661   35.5
+review_scores_cleanliness      9661   35.5
+review_scores_rating           9661   35.5
+last_review                    9661   35.5
+review_scores_communication    9661   35.5
+review_scores_accuracy         9662   35.5
+reviews_per_month              9661   35.5
+review_scores_value            9663   35.5
+review_scores_checkin          9662   35.5
+license                        9529   35.0
+estimated_revenue_l365d        2679    9.8
+price_quote_total_price        2679    9.8
+price_quote_price_per_night    2679    9.8
+price                          2679    9.8
+price_quote_raw                1689    6.2
+price_quote_checkout_date      1689    6.2
+price_quote_checkin_date       1689    6.2
+has_availability                457    1.7
+beds                            413    1.5
+description                     162    0.6
+bathrooms_text                  111    0.4
+bedrooms                         23    0.1
+
+Tekrarlanan id: 0
+
+price örnekleri: ['$14,950.00', '$1,030.83', '$8,972.50', '$5,795.89', '$1,588.25', '$66,655.36', '$7,271.50', '$7,217.50']
+
+bathrooms_text örnekleri: ['1 bath', '1 private bath', '1 bath', '1 bath', '2 baths', '1 bath', '1 shared bath', '1.5 baths']
+
+host_is_superhost örnekleri: ['f', 't', 'f', 'f', 'f', 'f', 't', 'f']
+
+room_type (ilk 15):
+ room_type
+Entire home/apt    18362
+Private room        8440
+Hotel room           272
+Shared room          158
+Name: count, dtype: int64
+
+host_is_superhost (ilk 15):
+ host_is_superhost
+f    21257
+t     5975
+Name: count, dtype: int64
+
+neighbourhood_cleansed (ilk 15):
+ neighbourhood_cleansed
+Beyoglu         7447
+Fatih           4135
+Sisli           3722
+Kadikoy         1948
+Besiktas        1457
+Esenyurt         944
+Bahcelievler     783
+Uskudar          590
+Bagcilar         473
+Kagithane        460
+Sile             421
+Atasehir         409
+Umraniye         332
+Maltepe          330
+Pendik           320
+Name: count, dtype: int64
+
+property_type (ilk 15):
+ property_type
+Entire rental unit                    13638
+Room in hotel                          3636
+Private room in rental unit            2541
+Entire home                            1523
+Entire serviced apartment              1105
+Entire condo                            929
+Room in boutique hotel                  756
+Room in aparthotel                      629
+Private room in bed and breakfast       564
+Private room in home                    397
+Private room in condo                   199
+Entire villa                            152
+Entire loft                             119
+Private room in serviced apartment       94
+Shared room in hotel                     75
+Name: count, dtype: int64
+
+Fiyat/gelir içeren sütunlar: ['price', 'price_quote_checkin_date', 'price_quote_checkout_date', 'price_quote_total_price', 'price_quote_price_per_night', 'price_quote_raw', 'estimated_occupancy_l365d', 'estimated_revenue_l365d']
+
+Sayısal özet:
+                                                 count          mean           std           min           25%           50%           75%           max
+id                                            27232.0  1.001027e+18  5.539620e+17  2.543600e+04  7.294697e+17  1.049009e+18  1.462046e+18  1.781935e+18
+scrape_id                                     27232.0  2.026093e+13  0.000000e+00  2.026093e+13  2.026093e+13  2.026093e+13  2.026093e+13  2.026093e+13
+neighborhood_overview                             0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+host_id                                       27232.0  4.736714e+16  2.811307e+17  8.592300e+04  2.022551e+08  4.268468e+08  5.280608e+08  1.781075e+18
+host_profile_id                               27232.0  1.481946e+18  5.188013e+16  1.462509e+18  1.463564e+18  1.469531e+18  1.470348e+18  1.781076e+18
+host_since                                        0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+hosts_time_as_user_years                      27232.0  5.370000e+00  3.700000e+00  0.000000e+00  3.000000e+00  4.000000e+00  8.000000e+00  1.600000e+01
+hosts_time_as_user_months                     27232.0  5.080000e+00  3.640000e+00  0.000000e+00  2.000000e+00  5.000000e+00  8.000000e+00  1.100000e+01
+hosts_time_as_host_years                      27232.0  4.300000e+00  3.300000e+00  0.000000e+00  2.000000e+00  3.000000e+00  6.000000e+00  1.500000e+01
+hosts_time_as_host_months                     27232.0  5.410000e+00  3.570000e+00  0.000000e+00  2.000000e+00  5.000000e+00  9.000000e+00  1.100000e+01
+host_response_time                                0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+host_response_rate                                0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+host_acceptance_rate                              0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+host_thumbnail_url                                0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+host_neighbourhood                                0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+host_listings_count                           27232.0  2.094000e+01  4.979000e+01  1.000000e+00  2.000000e+00  6.000000e+00  1.600000e+01  1.312000e+03
+host_total_listings_count                         0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+host_verifications                                0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+neighbourhood                                     0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+neighbourhood_group_cleansed                      0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+latitude                                      27232.0  4.103000e+01  5.000000e-02  4.081000e+01  4.101000e+01  4.103000e+01  4.105000e+01  4.149000e+01
+longitude                                     27232.0  2.897000e+01  1.500000e-01  2.801000e+01  2.897000e+01  2.898000e+01  2.900000e+01  2.990000e+01
+accommodates                                  27232.0  3.520000e+00  2.170000e+00  1.000000e+00  2.000000e+00  3.000000e+00  4.000000e+00  1.600000e+01
+bathrooms                                         0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+bedrooms                                      27209.0  1.480000e+00  1.420000e+00  0.000000e+00  1.000000e+00  1.000000e+00  2.000000e+00  5.000000e+01
+beds                                          26819.0  2.140000e+00  2.230000e+00  1.000000e+00  1.000000e+00  2.000000e+00  3.000000e+00  6.700000e+01
+price_quote_total_price                       24553.0  2.019301e+05  4.101218e+06  3.200000e+02  5.295000e+03  1.356800e+04  1.126900e+05  4.989148e+08
+price_quote_price_per_night                   24553.0  6.022490e+03  3.823967e+04  7.855000e+01  2.303000e+03  3.710000e+03  6.075000e+03  4.989148e+06
+minimum_nights                                27232.0  4.081000e+01  5.828000e+01  1.000000e+00  1.000000e+00  2.000000e+00  1.000000e+02  1.000000e+03
+maximum_nights                                27232.0  5.861400e+02  3.703800e+02  1.000000e+00  3.650000e+02  3.650000e+02  1.125000e+03  7.000000e+03
+minimum_minimum_nights                        27232.0  4.081000e+01  5.828000e+01  1.000000e+00  1.000000e+00  2.000000e+00  1.000000e+02  1.000000e+03
+maximum_minimum_nights                        27232.0  4.326000e+01  6.355000e+01  1.000000e+00  1.000000e+00  3.000000e+00  1.000000e+02  1.000000e+03
+minimum_maximum_nights                        27232.0  5.702800e+02  3.731600e+02  1.000000e+00  3.650000e+02  3.650000e+02  1.125000e+03  5.000000e+03
+maximum_maximum_nights                        27232.0  5.861400e+02  3.703800e+02  1.000000e+00  3.650000e+02  3.650000e+02  1.125000e+03  7.000000e+03
+minimum_nights_avg_ntm                        27232.0  4.225000e+01  6.132000e+01  1.000000e+00  1.000000e+00  3.000000e+00  1.000000e+02  1.000000e+03
+maximum_nights_avg_ntm                        27232.0  5.777900e+02  3.683700e+02  1.000000e+00  3.650000e+02  3.650000e+02  1.125000e+03  5.000000e+03
+calendar_updated                                  0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+availability_30                               27232.0  2.122000e+01  1.072000e+01  0.000000e+00  1.300000e+01  2.800000e+01  3.000000e+01  3.000000e+01
+availability_60                               27232.0  4.631000e+01  1.914000e+01  0.000000e+00  3.800000e+01  5.700000e+01  6.000000e+01  6.000000e+01
+availability_90                               27232.0  7.222000e+01  2.727000e+01  0.000000e+00  6.600000e+01  8.700000e+01  9.000000e+01  9.000000e+01
+availability_365                              27232.0  2.870100e+02  1.068300e+02  0.000000e+00  2.600000e+02  3.460000e+02  3.640000e+02  3.650000e+02
+number_of_reviews                             27232.0  2.294000e+01  5.043000e+01  0.000000e+00  0.000000e+00  3.000000e+00  2.200000e+01  1.862000e+03
+number_of_reviews_ltm                         27232.0  7.020000e+00  1.439000e+01  0.000000e+00  0.000000e+00  0.000000e+00  7.000000e+00  3.780000e+02
+number_of_reviews_l30d                        27232.0  6.200000e-01  1.420000e+00  0.000000e+00  0.000000e+00  0.000000e+00  1.000000e+00  3.100000e+01
+availability_eoy                              27232.0  7.601000e+01  2.858000e+01  0.000000e+00  7.000000e+01  9.100000e+01  9.400000e+01  9.500000e+01
+number_of_reviews_ly                          27232.0  5.620000e+00  1.305000e+01  0.000000e+00  0.000000e+00  0.000000e+00  4.000000e+00  3.960000e+02
+estimated_occupancy_l365d                     27232.0  4.195000e+01  7.227000e+01  0.000000e+00  0.000000e+00  0.000000e+00  5.400000e+01  2.550000e+02
+estimated_revenue_l365d                       24553.0  2.422804e+05  5.648588e+05  0.000000e+00  0.000000e+00  0.000000e+00  2.688750e+05  2.712708e+07
+review_scores_rating                          17571.0  4.580000e+00  6.800000e-01  0.000000e+00  4.500000e+00  4.790000e+00  4.970000e+00  5.000000e+00
+review_scores_accuracy                        17570.0  4.610000e+00  6.600000e-01  1.000000e+00  4.570000e+00  4.810000e+00  5.000000e+00  5.000000e+00
+review_scores_cleanliness                     17571.0  4.540000e+00  6.900000e-01  1.000000e+00  4.470000e+00  4.750000e+00  4.940000e+00  5.000000e+00
+review_scores_checkin                         17570.0  4.720000e+00  6.000000e-01  1.000000e+00  4.750000e+00  4.910000e+00  5.000000e+00  5.000000e+00
+review_scores_communication                   17571.0  4.730000e+00  6.000000e-01  1.000000e+00  4.750000e+00  4.930000e+00  5.000000e+00  5.000000e+00
+review_scores_location                        17570.0  4.650000e+00  5.900000e-01  1.000000e+00  4.590000e+00  4.830000e+00  5.000000e+00  5.000000e+00
+review_scores_value                           17569.0  4.540000e+00  6.800000e-01  1.000000e+00  4.500000e+00  4.740000e+00  4.910000e+00  5.000000e+00
+instant_bookable                                  0.0           NaN           NaN           NaN           NaN           NaN           NaN           NaN
+calculated_host_listings_count                27232.0  1.820000e+01  4.519000e+01  1.000000e+00  2.000000e+00  5.000000e+00  1.400000e+01  3.470000e+02
+calculated_host_listings_count_entire_homes   27232.0  1.525000e+01  4.500000e+01  0.000000e+00  0.000000e+00  2.000000e+00  1.000000e+01  3.470000e+02
+calculated_host_listings_count_private_rooms  27232.0  2.640000e+00  7.500000e+00  0.000000e+00  0.000000e+00  0.000000e+00  2.000000e+00  9.300000e+01
+calculated_host_listings_count_shared_rooms   27232.0  4.000000e-02  3.700000e-01  0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00  1.000000e+01
+reviews_per_month                             17571.0  1.240000e+00  1.520000e+00  1.000000e-02  1.800000e-01  6.900000e-01  1.830000e+00  2.812000e+01
+
+Puanı eksik ilanlarda yorum sayısı dağılımı:
+ number_of_reviews
+0    9661
+Name: count, dtype: int64
+
+Fiyat eksik & gelir eksik aynı satırlar mı? True

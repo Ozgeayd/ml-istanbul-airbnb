@@ -1,0 +1,73 @@
+Temizlik sonrası boyut: (27232, 83)
+
+Fiyat (TL) yüzdelikleri:
+ 0.000         79.0
+0.010        417.0
+0.050        835.0
+0.250       2303.0
+0.500       3710.0
+0.750       6075.0
+0.950      13933.0
+0.990      38318.0
+0.999     156544.0
+1.000    4989148.0
+Name: price, dtype: float64
+Fiyat > 100.000 TL: 43 | Fiyat < 300 TL: 82
+
+Fiyat eksik ilanlarda availability_365:
+ count    2679.0
+mean      154.8
+std       147.9
+min         0.0
+25%         0.0
+50%        89.0
+75%       336.5
+max       365.0
+Name: availability_365, dtype: float64
+Fiyatı olan ilanlarda availability_365:
+ count    24553.0
+mean       301.4
+std         90.3
+min          0.0
+25%        269.0
+50%        350.0
+75%        364.0
+max        365.0
+Name: availability_365, dtype: float64
+
+Tutarsızlık kontrolleri (ham -> temizlenmiş):
+  bedrooms > 10       : 59 -> 0
+  beds > 20           : 37 -> 0
+  minimum_nights > 365: 14 -> 0
+  puanı 0 olan        : 1 -> 0
+  banyo_sayisi eksik  : 113
+
+property_type başına farklı room_type sayısı:
+ 1    85
+3     2
+2     1
+Name: count, dtype: int64
+
+Olanak sayısı özeti:
+ count    27232.0
+mean        29.2
+std         16.6
+min          0.0
+25%         14.0
+50%         29.0
+75%         41.0
+max         99.0
+Name: olanak_sayisi, dtype: float64
+
+lisans_durumu:
+ lisans_durumu
+numarali             14549
+yok                   9529
+gayrimenkul_degil     2845
+muaf                   206
+gecersiz               103
+Name: count, dtype: int64
+
+Regresyon satır sayısı: 24428 / 27232 (çıkan: fiyat eksik 2679, aralık dışı 125)
+
+
