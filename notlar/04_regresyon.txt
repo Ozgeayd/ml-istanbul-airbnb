@@ -3,13 +3,13 @@ Seçilen Ridge alpha: {'model__alpha': 1}
 
 RF yaprak denemesi (log-RMSE, düşük = iyi):
  min_samples_leaf  CV_egitim  CV_dogrulama
-                1     0.1795        0.4835
-                5     0.3395        0.4939
-               20     0.4665        0.5211
+                1     0.1832        0.4931
+                5     0.3453        0.5017
+               20     0.4749        0.5301
 Seçilen RF: {'model__min_samples_leaf': 1}
 
 ===== SONUÇ TABLOSU (eğitim / test) =====
        Model CV_logRMSE      MAE (TL)           MSE (TL²)     RMSE (TL)       R2 (log)      MAPE %
     Baseline      0.818 3,072 / 3,037 4.46e+07 / 4.07e+07 6,680 / 6,381 0.000 / -0.000 81.0 / 82.7
-       Ridge      0.582 2,243 / 2,261 3.17e+07 / 3.10e+07 5,632 / 5,571  0.498 / 0.474 45.0 / 47.3
-RandomForest      0.484   769 / 1,707 8.71e+06 / 2.31e+07 2,952 / 4,804  0.954 / 0.663 11.6 / 34.6
+       Ridge      0.589 2,266 / 2,297 3.22e+07 / 3.19e+07 5,673 / 5,648  0.485 / 0.456 45.9 / 48.3
+RandomForest      0.493   772 / 1,729 8.73e+06 / 2.31e+07 2,955 / 4,809  0.952 / 0.648 11.9 / 36.1

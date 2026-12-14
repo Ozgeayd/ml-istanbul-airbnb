@@ -9,7 +9,7 @@ TARGET_CLF = "room_type"
 TARGET_REG = "log_fiyat"
 
 # Her iki görevde de kullanılan özellikler
-# (fiyat ve türevleri, property_type, oda tipine göre ev sahibi sayıları YOK)
+# (fiyat ve türevleri, room_type, property_type, oda tipine göre ev sahibi sayıları YOK)
 ORTAK_SAYISAL = [
     "accommodates", "bedrooms", "beds", "banyo_sayisi", "banyo_paylasimli",
     "olanak_sayisi", "latitude", "longitude", "minimum_nights", "availability_365",
@@ -19,10 +19,10 @@ ORTAK_SAYISAL = [
 ]
 ORTAK_KATEGORIK = ["neighbourhood_cleansed", "lisans_durumu"]
 
-# Sınıflandırma: hedef room_type -> ortak özellikler
+# Sınıflandırma: hedef room_type -> ortak özellikler (fiyat yok)
 CLF_SAYISAL, CLF_KATEGORIK = ORTAK_SAYISAL, ORTAK_KATEGORIK
-# Regresyon: hedef fiyat -> room_type burada özellik olabilir
-REG_SAYISAL, REG_KATEGORIK = ORTAK_SAYISAL, ORTAK_KATEGORIK + ["room_type"]
+# Regresyon: hedef fiyat -> ortak özellikler (room_type, sınıflandırma hedefi olduğu için yok)
+REG_SAYISAL, REG_KATEGORIK = ORTAK_SAYISAL, ORTAK_KATEGORIK
 
 
 def veri():
