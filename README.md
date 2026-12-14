@@ -21,6 +21,10 @@ Snapshot tarihi: **25 Eylül 2026** · Kaynak: https://insideairbnb.com/get-the-
 | Regresyon | `log(price)` | Baseline, Ridge, Random Forest |
 | Kümeleme | — (gözetimsiz) | K-Means (k = 6) |
 
+Görevler arası ayrım: bir görevin hedefi diğer görevlerde özellik olarak kullanılmaz.
+Sınıflandırmada fiyat ve türevleri, regresyonda `room_type`, kümelemede ikisi de kullanılmaz
+(kümelemede yalnız sonuçları yorumlamak için kullanılır).
+
 Sızıntı nedeniyle özellik olarak kullanılmayanlar: fiyattan türetilen sütunlar
 (`price_quote_*`, `estimated_revenue_l365d`); sınıflandırmada `property_type` ve oda tipine
 göre ev sahibi ilan sayıları (bkz. `06_sizinti.py`).
